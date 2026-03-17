@@ -9,7 +9,7 @@ This tool helps you to read out, plot and evaluate log data retrieved with the P
 * Makes your life simly easier
 
 ### Links
-[Read Me - what can it be used for](url)
-[Manual - explains all option to you](url)
-[Samples - shows you a sample log](url)
-[Contact - your go to person if something does not work](url)
+[Read Me - what can it be used for](url) <br>
+[Manual - explains all option to you](url) <br>
+[Samples - shows you a sample log](url) <br>
+[Contact - your go to person if something does not work](url) <br>
