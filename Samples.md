@@ -13,6 +13,10 @@ Each log file comes with the following format: <br>
 `DTA;21;43;97;0;656;2140;0;611;0;!` <br>
 `DTA;31;43;78;1;656;2150;-1;610;0;!` <br>
  <br>
-and so on
+and so on.  <br>
+The exact meaning (header with machine parameters),  <br>
+lines starting with "DTA" for measurements  <br>
+and what each parameter means, can be found in the repositorie's code.  <br>
+Also the meaning of the error codes sent by the Fatigue-Tester  <br>
 
  
