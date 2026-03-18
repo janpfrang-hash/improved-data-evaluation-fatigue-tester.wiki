@@ -2,7 +2,7 @@ This is a log file example: <br>
 <br>
 Each log file comes with the following format: <br>
 <br>
-=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.03.09 06:38:32 =~=~=~=~=~=~=~=~=~=~=~=
+\=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.03.09 06:38:32 =~=~=~=~=~=~=~=~=~=~=~=
 
 ### VoiceCoilTestStand V1.5 ID=2BC4D630 ###
 For display ceSID-48339C75
