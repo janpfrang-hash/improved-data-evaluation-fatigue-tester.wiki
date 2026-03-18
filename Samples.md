@@ -15,8 +15,8 @@ Each log file comes with the following format: <br>
  <br>
 and so on.  <br>
 The exact meaning (header with machine parameters),  <br>
-lines starting with "DTA" for measurements  <br>
+lines starting with "DTA" for measurements,  <br>
 and what each parameter means, can be found in the repositorie's code.  <br>
-Also the meaning of the error codes sent by the Fatigue-Tester  <br>
+Also the meaning of the error codes sent by the Fatigue-Tester.  <br>
 
  
